@@ -3,4 +3,4 @@ Welcome to the scilla wiki!
 Table of contents:
 
   - [Installation](https://github.com/edoardottt/scilla/wiki/Installation)
-  - [Examples]()
+  - [Examples](https://github.com/edoardottt/scilla/wiki/Examples)
