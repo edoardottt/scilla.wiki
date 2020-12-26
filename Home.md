@@ -2,5 +2,5 @@ Welcome to the scilla wiki!
 
 Table of contents:
 
-  - [Installation]()
+  - [Installation](https://github.com/edoardottt/scilla/wiki/Installation)
   - [Examples]()
