@@ -1,17 +1,28 @@
+### Requirements
+
+- [Go](https://golang.org/)
+
+### Linux
+
 - `git clone https://github.com/edoardottt/scilla.git`
 
 - `cd scilla`
 
-- **Linux** (run these commands with sudo)
+- `sudo make linux` (to install)
 
-    - `make linux` (to install)
-    - `make unlinux` (to uninstall)
+- `make unlinux` (to uninstall)
 
-- **Windows**
+### Windows
 
-    - `make windows` (to install)
-    - `make unwindows` (to uninstall)
+- `git clone https://github.com/edoardottt/scilla.git`
 
-    - Note: (with this type of installation, you can call the `scilla` command only in the scilla folder, see the [open issue](https://github.com/edoardottt/scilla/issues/10)) 
+- `cd scilla`
 
-- Once installed, run `scilla help` to verify the correct installation.
+- `make windows` (to install)
+
+- `make unwindows` (to uninstall)
+
+- Note: (with this type of installation, you can call the `scilla` command only in the scilla folder, see the [open issue](https://github.com/edoardottt/scilla/issues/10)) 
+
+
+Once installed, run `scilla help` to verify the correct installation.
