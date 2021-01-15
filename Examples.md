@@ -44,4 +44,5 @@
     - Specifying output format `scilla report -o txt -target target.domain`
     - Specifying directories wordlist `scilla report -wd dirs.txt -target target.domain`
     - Specifying subdomains wordlist `scilla report -ws subdomains.txt -target target.domain`
-    - Specifying status codes to be ignored `- scilla report -i 500,501,502 -target target.domain`
+    - Specifying status codes to be ignored in directories scanning `scilla report -id 500,501,502 -target target.domain`
+    - Specifying status codes to be ignored in subdomains scanning `scilla report -is 500,501,502 -target target.domain`
