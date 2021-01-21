@@ -18,9 +18,9 @@
 
 - `cd scilla`
 
-- `make windows` (to install)
-
-- `make unwindows` (to uninstall)
+- (install) `make windows` or `.\make.bat windows` (on powershell)
+   
+- (uninstall) `make unwindows` or `.\make.bat unwindows` (on powershell)
 
 - Note: (with this type of installation, you can call the `scilla` command only in the scilla folder, see the [open issue](https://github.com/edoardottt/scilla/issues/10)) 
 
