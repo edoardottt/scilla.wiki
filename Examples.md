@@ -10,12 +10,14 @@
     
     - `scilla dns -target target.domain`
     - `scilla dns -target -o txt target.domain`
+    - `scilla dns -target -o hmtl target.domain`
 
 - **Subdomains enumeration**
 
     - `scilla subdomain -target target.domain`
     - `scilla subdomain -w wordlist.txt -target target.domain`
     - `scilla subdomain -o txt -target target.domain`
+    - `scilla subdomain -o html -target target.domain`
     - `scilla subdomain -i 400 -target target.domain`
 
 - **Directories enumeration**
@@ -23,6 +25,7 @@
     - `scilla dir -target target.domain`
     - `scilla dir -w wordlist.txt -target target.domain`
     - `scilla dir -o txt -target target.domain`
+    - `scilla dir -o html -target target.domain`
     - `scilla dir -i 500,401 -target target.domain`
 
 - **Ports enumeration**
@@ -32,7 +35,8 @@
     - Specifying starting port (until the last one) `scilla port -p 20- -target target.domain`
     - Specifying ending port (from the first one) `scilla port -p -90 -target target.domain`
     - Specifying single port `scilla port -p 80 -target target.domain`
-    - Specifying output format `scilla port -o txt -target target.domain`
+    - Specifying output format (txt)`scilla port -o txt -target target.domain`
+    - Specifying output format (html)`scilla port -o html -target target.domain`
 
 - **Full report**
       
@@ -41,7 +45,8 @@
     - Specifying starting port (until the last one) `scilla report -p 20- -target target.domain`
     - Specifying ending port (from the first one) `scilla report -p -90 -target target.domain`
     - Specifying single port `scilla report -p 80 -target target.domain`
-    - Specifying output format `scilla report -o txt -target target.domain`
+    - Specifying output format (txt)`scilla report -o txt -target target.domain`
+    - Specifying output format (html)`scilla report -o html -target target.domain`
     - Specifying directories wordlist `scilla report -wd dirs.txt -target target.domain`
     - Specifying subdomains wordlist `scilla report -ws subdomains.txt -target target.domain`
     - Specifying status codes to be ignored in directories scanning `scilla report -id 500,501,502 -target target.domain`
