@@ -19,6 +19,7 @@
     - `scilla subdomain -o txt -target target.domain`
     - `scilla subdomain -o html -target target.domain`
     - `scilla subdomain -i 400 -target target.domain`
+    - `scilla subdomain -i 4** -target target.domain`
 
 - **Directories enumeration**
 
@@ -27,6 +28,7 @@
     - `scilla dir -o txt -target target.domain`
     - `scilla dir -o html -target target.domain`
     - `scilla dir -i 500,401 -target target.domain`
+    - `scilla dir -i 5**,401 -target target.domain`
 
 - **Ports enumeration**
       
@@ -51,3 +53,5 @@
     - Specifying subdomains wordlist `scilla report -ws subdomains.txt -target target.domain`
     - Specifying status codes to be ignored in directories scanning `scilla report -id 500,501,502 -target target.domain`
     - Specifying status codes to be ignored in subdomains scanning `scilla report -is 500,501,502 -target target.domain`
+    - Specifying status codes classes to be ignored in directories scanning `scilla report -id 5**,4** -target target.domain`
+    - Specifying status codes classes to be ignored in subdomains scanning `scilla report -is 5**,4** -target target.domain`
