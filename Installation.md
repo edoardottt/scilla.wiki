@@ -8,6 +8,8 @@
 
 - `cd scilla`
 
+- `go get`
+
 - `sudo make linux` (to install)
 
 - `make unlinux` (to uninstall)
@@ -17,6 +19,8 @@
 - `git clone https://github.com/edoardottt/scilla.git`
 
 - `cd scilla`
+
+- `go get`
 
 - (install) `make windows` or `.\make.bat windows` (on powershell)
    
