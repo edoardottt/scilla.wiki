@@ -1,18 +1,19 @@
-- **Help command**
+- **Help command**:
 
     - `scilla help`
 
-- **Examples**
+- **Examples**:
 
     - `scilla examples`
 
-- **DNS enumeration**
+- **DNS enumeration**:
     
     - `scilla dns -target target.domain`
-    - `scilla dns -target -o txt target.domain`
-    - `scilla dns -target -o hmtl target.domain`
+    - `scilla dns -o txt -target target.domain`
+    - `scilla dns -o html -target target.domain`
+    - `scilla dns -plain -target target.domain`
 
-- **Subdomains enumeration**
+- **Subdomains enumeration**:
 
     - `scilla subdomain -target target.domain`
     - `scilla subdomain -w wordlist.txt -target target.domain`
@@ -22,8 +23,9 @@
     - `scilla subdomain -i 4** -target target.domain`
     - `scilla subdomain -c -target target.domain`
     - `scilla subdomain -db -target target.domain`
+    - `scilla subdomain -plain -target target.domain`
 
-- **Directories enumeration**
+- **Directories enumeration**:
 
     - `scilla dir -target target.domain`
     - `scilla dir -w wordlist.txt -target target.domain`
@@ -32,8 +34,10 @@
     - `scilla dir -i 500,401 -target target.domain`
     - `scilla dir -i 5**,401 -target target.domain`
     - `scilla dir -c -target target.domain`
+    - `scilla dir -plain -target target.domain`
+    - `scilla dir -nr -target target.domain`
 
-- **Ports enumeration**
+- **Ports enumeration**:
       
     - Default (all ports, so 1-65635) `scilla port -target target.domain`
     - Specifying ports range `scilla port -p 20-90 -target target.domain`
@@ -42,9 +46,11 @@
     - Specifying single port `scilla port -p 80 -target target.domain`
     - Specifying output format (txt)`scilla port -o txt -target target.domain`
     - Specifying output format (html)`scilla port -o html -target target.domain`
+    - Specifying multiple ports `scilla port -p 21,25,80 -target target.domain`
     - Specifying common ports `scilla port -common -target target.domain`
+    - Print only results `scilla port -plain -target target.domain`
 
-- **Full report**
+- **Full report**:
       
     - Default (all ports, so 1-65635) `scilla report -target target.domain`
     - Specifying ports range `scilla report -p 20-90 -target target.domain`
@@ -64,3 +70,4 @@
     - Use also a public database for subdomains enumeration `scilla report -db -target target.domain`
     - Specifying multiple ports `scilla report -p 21,25,80 -target target.domain`
     - Specifying common ports `scilla report -common -target target.domain`
+    - No follow redirects `scilla report -nr -target target.domain`
