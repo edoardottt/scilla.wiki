@@ -24,6 +24,7 @@
     - `scilla subdomain -c -target target.domain`
     - `scilla subdomain -db -target target.domain`
     - `scilla subdomain -plain -target target.domain`
+    - `scilla subdomain -db -no-check -target target.domain`
 
 - **Directories enumeration**:
 
