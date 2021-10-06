@@ -25,6 +25,8 @@
     - `scilla subdomain -db -target target.domain`
     - `scilla subdomain -plain -target target.domain`
     - `scilla subdomain -db -no-check -target target.domain`
+    - `scilla subdomain -db -spyse -target target.domain`
+    - `scilla subdomain -db -vt -target target.domain`
 
 - **Directories enumeration**:
 
@@ -72,3 +74,5 @@
     - Specifying multiple ports `scilla report -p 21,25,80 -target target.domain`
     - Specifying common ports `scilla report -common -target target.domain`
     - No follow redirects `scilla report -nr -target target.domain`
+    - Use Spyse as subdomains source `scilla report -db -spyse -target target.domain`
+    - Use VirusTotal as subdomains source `scilla report -db -vt -target target.domain`
