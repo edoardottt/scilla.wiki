@@ -12,6 +12,8 @@
 
 - `sudo make linux` (to install)
 
+- Edit the `~/.config/scilla/keys.yaml` file if you want to use api keys
+
 - `make unlinux` (to uninstall)
 
 ### Windows
@@ -23,6 +25,8 @@
 - `go get`
 
 - (install) `make windows` or `.\make.bat windows` (on powershell)
+
+- Create a `keys.yaml` file  if you want to use api keys
    
 - (uninstall) `make unwindows` or `.\make.bat unwindows` (on powershell)
 
@@ -30,3 +34,9 @@
 
 
 Once installed, run `scilla help` to verify the correct installation.
+
+## keys.yaml file sample
+```yaml
+Spyse: APIKEY-HERE
+VirusTotal: APIKEY-HERE
+```
